@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+
+# Build results
+Debug/
+Save/
+x64/
+x86/
+build/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+*.tlog
+*.pdb
+*.gch
+*.exe
+
+# Temporary files
+*.tmp
+*.obj
+*.lastbuildstate
